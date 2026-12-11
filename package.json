@@ -8,18 +8,18 @@
     "dev": "sanity dev",
     "start": "sanity preview",
     "build": "sanity build",
-    "deploy": "sanity deploy",
+    "deploy": "sanity deploy --external",
     "deploy-graphql": "sanity graphql deploy"
   },
   "keywords": [
     "sanity"
   ],
   "dependencies": {
-    "@sanity/vision": "^6.23.0",
-    "react": "^19.2.2",
-    "react-dom": "^19.2.2",
-    "sanity": "^6.23.0",
-    "styled-components": "^6.1.18"
+    "@sanity/vision": "^7.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.0.0",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@sanity/eslint-config-studio": "^7.0.0",
@@ -29,7 +29,7 @@
     "typescript": "^5.8"
   },
   "engines": {
-    "node": ">=22.12"
+    "node": ">=22.21"
   },
   "prettier": {
     "semi": false,
@@ -44,6 +44,11 @@
     "smol-toml": "^1.9.1",
     "typeid-js": {
       "uuid": "^11.1.1"
+    },
+    "tar": "^8.1.7",
+    "css-select": "^7.0.0",
+    "@module-federation/dts-plugin": {
+      "ws": "^8.23.2"
     }
   }
 }
