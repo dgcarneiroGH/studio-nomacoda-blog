@@ -1,4 +1,4 @@
-import {defineField, defineType} from 'sanity'
+import { defineField, defineType } from 'sanity'
 
 // Reseñas de la web. Las que llegan por el formulario se crean como borrador
 // (Netlify function "reviews" del portfolio): revisar y pulsar Publish.
